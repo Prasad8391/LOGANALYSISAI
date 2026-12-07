@@ -1,0 +1,56 @@
+Incident ID: CAN-001
+
+Error:
+BUS OFF
+
+Description:
+CAN controller entered Bus Off state.
+
+Possible Causes:
+- Short circuit
+- Missing termination resistor
+- ECU hardware fault
+- Incorrect baud rate
+
+Resolution:
+- Verify 120 Ohm termination
+- Check CANH/CANL wiring
+- Validate bus speed configuration
+
+---------------------------------------------------
+
+Incident ID: CAN-002
+
+Error:
+ERROR FRAME
+
+Description:
+Error frame generated repeatedly.
+
+Possible Causes:
+- Bit timing mismatch
+- Electromagnetic interference
+- Faulty ECU
+
+Resolution:
+- Verify baud rate
+- Check ECU configuration
+
+---------------------------------------------------
+
+Incident ID: CAN-003
+
+Error:
+MESSAGE TIMEOUT
+
+Description:
+Expected CAN message not received.
+
+Possible Causes:
+- ECU offline
+- Network congestion
+- Incorrect message routing
+
+Resolution:
+- Verify ECU power
+- Check network integrity

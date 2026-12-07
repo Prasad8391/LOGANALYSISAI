@@ -1,0 +1,6 @@
+ollama
+chromadb
+pandas
+openpyxl
+reportlab
+numpy
